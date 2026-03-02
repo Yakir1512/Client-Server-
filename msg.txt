@@ -1,0 +1,5 @@
+message: C:\Users\BobmoKlat\.vscode\PyServer\messege.txt
+WINDOW_SIZE :4
+MAX_SIZE:100
+TIME_OUT:5
+DINAMIC MESSAGE SIZE:FALSE
